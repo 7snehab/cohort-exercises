@@ -15,7 +15,6 @@ export const authMiddleware = async (
   next: NextFunction,
 ) => {
   const token = req.headers.authorization?.slice(7);
-  console.log(token);
 
   if (!token) {
     return res.status(404).json({

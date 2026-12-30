@@ -14,7 +14,7 @@ export function Signin() {
     e.preventDefault();
     const token = await signin({ email, password });
     login(token);
-    navigate("/todo");
+    navigate("/todos");
   };
   return (
     <form onSubmit={handleSubmit}>

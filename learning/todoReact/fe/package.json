@@ -9,6 +9,7 @@
     "start": "NODE_ENV=production bun src/index.ts"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.109.0",
     "axios": "^1.22.0",
     "react": "^19",
     "react-dom": "^19",
